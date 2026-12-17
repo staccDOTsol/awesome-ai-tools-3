@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 <h1 align="center"> 🔥 2026年优质500+ai工具合集  </h1>
 <p align="center">
   💼 一份精心整理的中文 AI 工具大全，涵盖 10 大领域、优质500+ 款工具，全部以表格形式呈现，包含核心功能、免费额度、上手难度、适用人群和官方链接。
